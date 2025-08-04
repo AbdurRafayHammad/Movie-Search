@@ -1,0 +1,86 @@
+.search-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 3rem auto 2rem;
+  background: #1f2123;
+  border-radius: 2rem;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.search-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.search-controls select,
+.search-controls input {
+  padding: 0.85rem 1.2rem;
+  font-size: 1.1rem;
+  border-radius: 0.8rem;
+  background-color: #141517;
+  border: 2px solid #2d2f32;
+  color: #f9d3b4;
+  font-family: var(--font-raleway);
+  transition: border-color 0.3s ease;
+  min-width: 200px;
+}
+
+.search-controls select:focus,
+.search-controls input:focus {
+  border-color: #9ef3fc;
+  outline: none;
+  box-shadow: 0 0 8px #00bfff33;
+}
+
+.search-controls input:disabled {
+  background-color: #222;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.search-controls button {
+  padding: 0.85rem 1.5rem;
+  font-size: 1.05rem;
+  border-radius: 0.8rem;
+  border: none;
+  background-color: #00bfff;
+  color: white;
+  font-family: var(--font-raleway);
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.search-controls button:hover {
+  background-color: #009acd;
+  transform: scale(1.05);
+}
+
+.fav-btn {
+  background-color: #6c757d;
+}
+
+.fav-btn.active {
+  background-color: crimson;
+}
+
+@media screen and (max-width: 768px) {
+  .search-container {
+    padding: 1.5rem;
+  }
+
+  .search-controls {
+    flex-direction: column;
+  }
+
+  .search-controls select,
+  .search-controls input,
+  .search-controls button {
+    width: 100%;
+    max-width: 400px;
+  }
+}
